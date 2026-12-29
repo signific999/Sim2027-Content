@@ -1,6 +1,6 @@
-# Sim2027 RC4 for Windows x64
+# Sim2027 RC4.1 for Windows x64
 
-**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/vehicles-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/vehicles-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.4) · [Visual tour](https://signific999.github.io/Sim2027/)
+**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/vehicles-002/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/vehicles-002) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.4.1) · [Visual tour](https://signific999.github.io/Sim2027/)
 
 1. Download the unsigned installer. Compare its SHA-256 with SHA256SUMS.txt in the release. Allow 14 GiB free for a full installation. Earth Starter downloads about 5.48 GiB.
 2. Close running Sim2027 applications. Keep the HTTPS source and choose a fresh folder or your existing RC2 or RC3 installation. If updating installed editors, select the tools pack too.
@@ -9,7 +9,7 @@
 
 ## RC4 vehicles
 
-Choose **Bavaria Sport** or **Armored Car + EV** under Cars and Trucks. Raceta is under Fictional. Use the RC4 installer even if you already have RC3. Select tools to update FlightLab and the editors. The armored car download includes both diesel and electric variants.
+Choose **Bavaria Sport** or **Armored Car + EV** under Cars and Trucks. Raceta is under Fictional. Use the RC4.1 installer even if you already have RC3. Select tools to update FlightLab and the editors. The armored car download includes both diesel and electric variants.
 
 - Bavaria adds **Effects**, a Salt Lake damage and fire scenario.
 - Check **Bavaria Sport, USS Harry S. Truman and Hawaii** together for **TrumanElevator**, a drive on the carrier deck off Oahu.
@@ -26,13 +26,13 @@ The editors and FlightLab are optional. VehicleEditor and FlightLab use native .
 
 ## Upgrades and offline installation
 
-Setup checks existing files and downloads only missing or recognized outdated packs. It backs up known RC2 and RC3 files beside the replacements as .bak files. User edits stop installation. Unchecking an option leaves installed files in place. Rerun setup to resume an interrupted download.
+Setup checks existing files and downloads only missing or recognized outdated packs. It backs up known RC2, RC3 and RC4 files beside the replacements as .bak files. User edits stop installation. Unchecking an option leaves installed files in place. Rerun setup to resume an interrupted download.
 
-For offline use, save the 16 core ZIPs from [Earth Starter](https://github.com/signific999/Sim2027-Content/releases/tag/earth-001) and the runtime ZIP from [RC4](https://github.com/signific999/Sim2027-Content/releases/tag/vehicles-001) in one folder. Add RC4 tools and the desired RC4 vehicles and scenario ZIPs. Truman still uses the vehicle-Truman archive from [RC3](https://github.com/signific999/Sim2027-Content/releases/tag/earth-002). Demo vehicle ZIPs and the Pontoon scenarios ZIP come from Earth Starter. Get the aircraft and scenario ZIPs from the [aircraft release](https://github.com/signific999/Sim2027-Content/releases/tag/aircraft-001). For offline installation of every option, use all five aircraft ZIPs and all five new scenario ZIPs. For Hawaii add all four Hawaii data ZIPs and the hawaii-credits ZIP from the [Hawaii release](https://github.com/signific999/Sim2027-Content/releases/tag/hawaii-001). Add its scenarios ZIP if also installing Truman and the F-14B. The separate -Source.zip archives are for editing only. Keep names intact. Browse to the folder in setup. The catalog lists each file and digest.
+For offline use, save the 16 core ZIPs from [Earth Starter](https://github.com/signific999/Sim2027-Content/releases/tag/earth-001) and the runtime ZIP from [RC4.1](https://github.com/signific999/Sim2027-Content/releases/tag/vehicles-002) in one folder. Add [RC4](https://github.com/signific999/Sim2027-Content/releases/tag/vehicles-001) tools and the desired RC4 vehicles and scenario ZIPs. Truman still uses the vehicle-Truman archive from [RC3](https://github.com/signific999/Sim2027-Content/releases/tag/earth-002). Demo vehicle ZIPs and the Pontoon scenarios ZIP come from Earth Starter. Get the aircraft and scenario ZIPs from the [aircraft release](https://github.com/signific999/Sim2027-Content/releases/tag/aircraft-001). For offline installation of every option, use all five aircraft ZIPs and all five new scenario ZIPs. For Hawaii add all four Hawaii data ZIPs and the hawaii-credits ZIP from the [Hawaii release](https://github.com/signific999/Sim2027-Content/releases/tag/hawaii-001). Add its scenarios ZIP if also installing Truman and the F-14B. The separate -Source.zip archives are for editing only. Keep names intact. Browse to the folder in setup. The catalog lists each file and digest.
 
-For PowerShell, download the CLI from the RC4 release and run
+For PowerShell, download the CLI from the RC4.1 release and run
 
-    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/vehicles-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Bavaria vehicle-ArmoredCar vehicle-Raceta
+    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/vehicles-002 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Bavaria vehicle-ArmoredCar vehicle-Raceta
 
 Use hawaii alone for Starter with Hawaii. Omit all three options for Starter alone. Use full for every available option, or specify tools and individual vehicle IDs such as vehicle-F14B, vehicle-F15D, vehicle-F16, vehicle-P51 and vehicle-R44.
 
