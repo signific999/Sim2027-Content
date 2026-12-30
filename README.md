@@ -1,6 +1,14 @@
-# Sim2027 RC5.4 for Windows x64
+# Sim2027 RC6 for Windows x64
 
-**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/titan-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/titan-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.5.4) · [Visual tour](https://signific999.github.io/Sim2027/)
+**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/rc6-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/rc6-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.6) · [Visual tour](https://signific999.github.io/Sim2027/)
+
+**P-38 Lightning** adds a FlightGear twin-engine fighter with 18 liveries. Select **World War II / P-38 Lightning**. [Aircraft credits](https://github.com/signific999/Sim2027/blob/v2027-rc.6/licenses/P38/CREDITS.md) and [editable source](https://github.com/signific999/Sim2027-Content/releases/download/rc6-001/P38-Source.zip).
+
+**Venus surveys** adds 332 MiB of radar imagery, stereo elevation and reconstructed terrain. Setup automatically includes Surfaces and Orbital Atlas. Run `scripts/launch/Run-Venus-Surface.cmd` or add Kestrel for `Run-Kestrel-Venus.cmd` at Venera 13. [Survey credits and coverage](https://github.com/signific999/Sim2027/blob/v2027-rc.6/licenses/Venus.md).
+
+**Carrier and radar flights** bring new F-14B instruments and recorded approaches. Select F-14B, Truman and Hawaii together for `Replay-Truman-Recovery.cmd` in `scripts/launch`. Select F-14B and F-15D for RadarFlight.
+
+**Upgrading** requires closing the simulator and editors. Choose your existing folder and reselect your installed options, including tools, in one Install / verify pass. RC6 updates the runtime, flight definitions, weather, glare, frame pacing, audio, FlightLab and both editors. Allow 36 GiB free for a full installation.
 
 **Titan terrain** - Select Solar System / Surfaces. Existing RC5.3 Surfaces installations need about 132 MiB. Choose Armored Car + EV together with Surfaces for three rover scripts, or choose Kestrel in Free exploration.
 
@@ -8,7 +16,7 @@
 
 **Mars and Jezero** - Select Scenery / Mars and Jezero (3.78 GiB download, 7.94 GiB installed). Select Kestrel with Mars to explore Meridian House in Jezero. Moon and Orbital Atlas are independent options. [Credits](https://github.com/signific999/Sim2027/blob/v2027-rc.5.2/licenses/Mars.md)
 
-**Additional solar system surfaces** - Select Solar System / Surfaces to include the Orbital Atlas and 826 MiB of additional terrain. Explore Mercury, Venus, Io, Europa, Enceladus, Ganymede, Callisto, Mimas, Tethys, Dione and Rhea. On Titan, visit the Huygens channel, equatorial dunes and northern shore. [Titan credits](https://github.com/signific999/Sim2027/blob/v2027-rc.5.4/licenses/Titan.md) [Credits](https://github.com/signific999/Sim2027/blob/v2027-rc.5.3/licenses/SolarSurfaces.md)
+**Additional solar system surfaces** - Select Solar System / Surfaces to include the Orbital Atlas and 826 MiB of additional terrain. Explore Mercury, Venus, Io, Europa, Enceladus, Ganymede, Callisto, Mimas, Tethys, Dione and Rhea. On Titan, visit the Huygens channel, equatorial dunes and northern shore. [Titan credits](https://github.com/signific999/Sim2027/blob/v2027-rc.6/licenses/Titan.md) [Credits](https://github.com/signific999/Sim2027/blob/v2027-rc.5.3/licenses/SolarSurfaces.md)
 
 **RC5 Orbital Atlas** — Select Solar System / Orbital Atlas for 16 orbital destinations. The 875 MiB download uses the RC4.3 simulator. Run scripts/launch/Run-Solar-System.cmd and use Page Up or Page Down to change targets. For offline installs include all ten orbit ZIPs from RC5. No vehicle is required. Surface terrain is separate.
 
@@ -16,7 +24,7 @@
 
 **VR switching** — Press **Ctrl+Tab** to switch between desktop and OpenXR during a session. The desktop mirror now runs independently of the headset. Close Sim2027 and select your existing installation to upgrade.
 
-1. Download the unsigned installer. Compare its SHA-256 with SHA256SUMS.txt in the release. Allow 34 GiB free for a full installation. Earth Starter downloads about 5.48 GiB.
+1. Download the unsigned installer. Compare its SHA-256 with SHA256SUMS.txt in the release. Allow 36 GiB free for a full installation. Earth Starter downloads about 5.48 GiB.
 2. Close running Sim2027 applications. Keep the HTTPS source and choose a fresh folder or your existing Sim2027 installation. If updating installed editors, select the tools pack too.
 3. Select **Scenery / Hawaii** for island detail. Select any combination of F-14B, F-15D and F-16 under **Modern Aircraft**, P-51 under **World War II**, or R44 under **Helicopters**. Choose **Marine / USS Harry S. Truman** to add the carrier. **Demo Vehicles** includes Trainer by default and offers Explorer, Fanjet, Helicopter, Jet, Pontoon and Roadster individually. Pontoon includes Deer Creek and Water scenarios.
 4. Select **Install / verify**, then open Run-Sim2027.cmd. Choose **TomcatPacific** for a catapult start when both the F-14B and Truman are selected. Choose **TrumanPacific** to command the carrier in the Pacific without Hawaii or an F-14B. Use Free exploration and the Demo Vehicles filter for the sample vehicles.
@@ -46,19 +54,13 @@ The editors and FlightLab are optional. VehicleEditor and FlightLab use native .
 
 Setup checks existing files and downloads only missing or recognized outdated packs. It backs up known RC2, RC3 and RC4 files beside the replacements as .bak files. User edits stop installation. Unchecking an option leaves installed files in place. Rerun setup to resume an interrupted download.
 
-For offline Moon and Copernicus setup include the ZIPs from [RC5.1](https://github.com/signific999/Sim2027-Content/releases/tag/moon-001).
+For an offline installation, use the RC6 catalog.xml. Collect the required ZIPs using each part's source URL and name, falling back to the catalog source when omitted. Keep the original filenames together in one folder. Many unchanged packages come from earlier releases. Point Setup at this folder.
 
-For offline Mars and Jezero setup include the ZIPs from [RC5.2](https://github.com/signific999/Sim2027-Content/releases/tag/mars-001).
+For PowerShell, download the RC6 CLI and run
 
-For offline Solar System / Surfaces, collect the ten [Orbital Atlas ZIPs](https://github.com/signific999/Sim2027-Content/releases/tag/atlas-001), the four terrain ZIPs from [RC5.3](https://github.com/signific999/Sim2027-Content/releases/tag/solar-001) excluding solar-extra, and the [Titan ZIPs](https://github.com/signific999/Sim2027-Content/releases/tag/titan-001).
+    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/rc6-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-P38 venus
 
-For offline use, save the 16 core ZIPs from [Earth Starter](https://github.com/signific999/Sim2027-Content/releases/tag/earth-001) and the runtime ZIP from [RC4.3](https://github.com/signific999/Sim2027-Content/releases/tag/rc43) in one folder. For the rover, add the [Kestrel ZIP](https://github.com/signific999/Sim2027-Content/releases/download/vehicles-003/vehicle-Kestrel-319d9b11d9e6fe3f.zip) to that folder. Add [RC4](https://github.com/signific999/Sim2027-Content/releases/tag/vehicles-001) tools and the desired RC4 vehicles and scenario ZIPs. Truman still uses the vehicle-Truman archive from [RC3](https://github.com/signific999/Sim2027-Content/releases/tag/earth-002). Demo vehicle ZIPs and the Pontoon scenarios ZIP come from Earth Starter. Get the aircraft and scenario ZIPs from the [aircraft release](https://github.com/signific999/Sim2027-Content/releases/tag/aircraft-001). For offline installation of every option, use all five aircraft ZIPs and all five new scenario ZIPs. For Hawaii add all four Hawaii data ZIPs and the hawaii-credits ZIP from the [Hawaii release](https://github.com/signific999/Sim2027-Content/releases/tag/hawaii-001). Add its scenarios ZIP if also installing Truman and the F-14B. The separate -Source.zip archives are for editing only. Keep names intact. Browse to the folder in setup. The catalog lists each file and digest.
-
-For PowerShell, download the CLI from the RC4.2 release and run
-
-    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/titan-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Bavaria vehicle-ArmoredCar vehicle-Raceta
-
-Use hawaii alone for Starter with Hawaii. Omit all three options for Starter alone. Use full for every available option, or specify tools and individual vehicle IDs such as vehicle-F14B, vehicle-F15D, vehicle-F16, vehicle-P51 and vehicle-R44.
+Use `full` for all options or add `tools` to install the editors and FlightLab.
 
 ## Credits and sources
 
@@ -68,4 +70,4 @@ Hawaii includes modified Copernicus data, ESA WorldCover, USGS and USDA data, Op
 
 [Aircraft attribution and editable downloads](https://github.com/signific999/Sim2027/blob/main/FLIGHTGEAR.md) include FlightGear credits and the available source projects. See licenses/ in the installation for package-specific notices.
 
-[Truman editable source](https://github.com/signific999/Sim2027-Content/releases/download/earth-002/Truman-Source.zip) includes the original project inputs, editable bridge, export scripts, notices and GPL v2. See licenses/Truman after installing. Keep all notices including Earth-Credits.md, NOTICE.txt, airports/NOTICE.md, catalog/NOTICE.md, THIRD_PARTY.md and licenses/. Includes © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), with derived databases under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+[Truman editable source](https://github.com/signific999/Sim2027-Content/releases/download/rc6-001/Truman-Source.zip) includes the original project inputs, editable bridge, export scripts, notices and GPL v2. See licenses/Truman after installing. Keep all notices including Earth-Credits.md, NOTICE.txt, airports/NOTICE.md, catalog/NOTICE.md, THIRD_PARTY.md and licenses/. Includes © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), with derived databases under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
