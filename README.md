@@ -1,12 +1,14 @@
-# Sim2027 RC5.3 for Windows x64
+# Sim2027 RC5.4 for Windows x64
 
-**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/solar-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/solar-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.5.3) · [Visual tour](https://signific999.github.io/Sim2027/)
+**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/titan-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/titan-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.5.4) · [Visual tour](https://signific999.github.io/Sim2027/)
+
+**Titan terrain** - Select Solar System / Surfaces. Existing RC5.3 Surfaces installations need about 132 MiB. Choose Armored Car + EV together with Surfaces for three rover scripts, or choose Kestrel in Free exploration.
 
 **Moon and Copernicus** - Select Scenery / Moon and Copernicus (4.47 GiB download, 7.94 GiB installed). Select Kestrel and Armored Car + EV with Moon for Copernicus. Select Explorer with Moon for LunarOrbit. [Credits](https://github.com/signific999/Sim2027/blob/v2027-rc.5.1/licenses/Moon.md)
 
 **Mars and Jezero** - Select Scenery / Mars and Jezero (3.78 GiB download, 7.94 GiB installed). Select Kestrel with Mars to explore Meridian House in Jezero. Moon and Orbital Atlas are independent options. [Credits](https://github.com/signific999/Sim2027/blob/v2027-rc.5.2/licenses/Mars.md)
 
-**Additional solar system surfaces** - Select Solar System / Surfaces to include the Orbital Atlas and 694 MiB of additional terrain. Explore Mercury, Venus, Io, Europa, Enceladus, Ganymede, Callisto, Mimas, Tethys, Dione and Rhea. Titan is available in orbit only. [Credits](https://github.com/signific999/Sim2027/blob/v2027-rc.5.3/licenses/SolarSurfaces.md)
+**Additional solar system surfaces** - Select Solar System / Surfaces to include the Orbital Atlas and 826 MiB of additional terrain. Explore Mercury, Venus, Io, Europa, Enceladus, Ganymede, Callisto, Mimas, Tethys, Dione and Rhea. On Titan, visit the Huygens channel, equatorial dunes and northern shore. [Titan credits](https://github.com/signific999/Sim2027/blob/v2027-rc.5.4/licenses/Titan.md) [Credits](https://github.com/signific999/Sim2027/blob/v2027-rc.5.3/licenses/SolarSurfaces.md)
 
 **RC5 Orbital Atlas** — Select Solar System / Orbital Atlas for 16 orbital destinations. The 875 MiB download uses the RC4.3 simulator. Run scripts/launch/Run-Solar-System.cmd and use Page Up or Page Down to change targets. For offline installs include all ten orbit ZIPs from RC5. No vehicle is required. Surface terrain is separate.
 
@@ -48,13 +50,13 @@ For offline Moon and Copernicus setup include the ZIPs from [RC5.1](https://gith
 
 For offline Mars and Jezero setup include the ZIPs from [RC5.2](https://github.com/signific999/Sim2027-Content/releases/tag/mars-001).
 
-For offline Additional solar system surfaces setup include the ZIPs from [RC5.3](https://github.com/signific999/Sim2027-Content/releases/tag/solar-001).
+For offline Solar System / Surfaces, collect the ten [Orbital Atlas ZIPs](https://github.com/signific999/Sim2027-Content/releases/tag/atlas-001), the four terrain ZIPs from [RC5.3](https://github.com/signific999/Sim2027-Content/releases/tag/solar-001) excluding solar-extra, and the [Titan ZIPs](https://github.com/signific999/Sim2027-Content/releases/tag/titan-001).
 
 For offline use, save the 16 core ZIPs from [Earth Starter](https://github.com/signific999/Sim2027-Content/releases/tag/earth-001) and the runtime ZIP from [RC4.3](https://github.com/signific999/Sim2027-Content/releases/tag/rc43) in one folder. For the rover, add the [Kestrel ZIP](https://github.com/signific999/Sim2027-Content/releases/download/vehicles-003/vehicle-Kestrel-319d9b11d9e6fe3f.zip) to that folder. Add [RC4](https://github.com/signific999/Sim2027-Content/releases/tag/vehicles-001) tools and the desired RC4 vehicles and scenario ZIPs. Truman still uses the vehicle-Truman archive from [RC3](https://github.com/signific999/Sim2027-Content/releases/tag/earth-002). Demo vehicle ZIPs and the Pontoon scenarios ZIP come from Earth Starter. Get the aircraft and scenario ZIPs from the [aircraft release](https://github.com/signific999/Sim2027-Content/releases/tag/aircraft-001). For offline installation of every option, use all five aircraft ZIPs and all five new scenario ZIPs. For Hawaii add all four Hawaii data ZIPs and the hawaii-credits ZIP from the [Hawaii release](https://github.com/signific999/Sim2027-Content/releases/tag/hawaii-001). Add its scenarios ZIP if also installing Truman and the F-14B. The separate -Source.zip archives are for editing only. Keep names intact. Browse to the folder in setup. The catalog lists each file and digest.
 
 For PowerShell, download the CLI from the RC4.2 release and run
 
-    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/solar-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Bavaria vehicle-ArmoredCar vehicle-Raceta
+    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/titan-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Bavaria vehicle-ArmoredCar vehicle-Raceta
 
 Use hawaii alone for Starter with Hawaii. Omit all three options for Starter alone. Use full for every available option, or specify tools and individual vehicle IDs such as vehicle-F14B, vehicle-F15D, vehicle-F16, vehicle-P51 and vehicle-R44.
 
