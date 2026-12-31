@@ -1,6 +1,20 @@
 # Sim2027 RC7 for Windows x64
 
-**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/rc7-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/rc7-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.7) · [Visual tour](https://signific999.github.io/Sim2027/)
+**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/manager-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/manager-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.7.1) · [Visual tour](https://signific999.github.io/Sim2027/)
+
+## Content Manager 1.0
+
+**Upgrading from RC7 or earlier?** Download the new setup once. Close the simulator and editors, choose the existing installation folder, confirm the selected packs and click **Install / verify**. This release keeps the RC7 simulator, world renderer, editors and assets. It adds a launcher check and installs `Sim2027-Content.exe` in that folder.
+
+Open **Sim2027-Content.exe** to find new content, verify files or change update preferences. **Run-Sim2027.cmd** starts the simulator and checks in the background once a day by default. Launching the simulator executable directly skips the check. The manager can update itself automatically. Simulator and content downloads require your approval.
+
+**Windows signature notice.** The two installers are signed with the project's self-signed certificate. Windows may report an untrusted publisher. Verify the downloaded setup against the SHA-256 below. You do not need to install the certificate or change Windows trust settings.
+
+```text
+f20752765a52c8a2913fd82478572b3062f2214b62fa0a0c65ed6de83141c482  Sim2027-Setup.exe
+```
+
+[Manager guide and offline instructions](https://github.com/signific999/Sim2027/blob/v2027-rc.7.1/installer/ContentManager.md) · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/manager-001)
 
 ## Raceta and Scout expedition
 
@@ -40,7 +54,7 @@ Allow 36 GiB free for a full installation, with extra room for backups during up
 
 **VR switching** — Press **Ctrl+Tab** to switch between desktop and OpenXR during a session. The desktop mirror now runs independently of the headset. Close Sim2027 and select your existing installation to upgrade.
 
-1. Download the unsigned installer. Compare its SHA-256 with SHA256SUMS.txt in the release. Allow 36 GiB free for a full installation. Earth Starter downloads about 5.48 GiB.
+1. Download the signed installer. Compare its SHA-256 with SHA256SUMS.txt in the release. Allow 36 GiB free for a full installation. Earth Starter downloads about 5.48 GiB.
 2. Close running Sim2027 applications. Keep the HTTPS source and choose a fresh folder or your existing Sim2027 installation. If updating installed editors, select the tools pack too.
 3. Select **Scenery / Hawaii** for island detail. Select any combination of F-14B, F-15D and F-16 under **Modern Aircraft**, P-51 under **World War II**, or R44 under **Helicopters**. Choose **Marine / USS Harry S. Truman** to add the carrier. **Demo Vehicles** includes Trainer by default and offers Explorer, Fanjet, Helicopter, Jet, Pontoon and Roadster individually. Pontoon includes Deer Creek and Water scenarios.
 4. Select **Install / verify**, then open Run-Sim2027.cmd. Choose **TomcatPacific** for a catapult start when both the F-14B and Truman are selected. Choose **TrumanPacific** to command the carrier in the Pacific without Hawaii or an F-14B. Use Free exploration and the Demo Vehicles filter for the sample vehicles.
@@ -70,11 +84,11 @@ The editors and FlightLab are optional. VehicleEditor and FlightLab use native .
 
 Setup checks existing files and downloads only missing or recognized outdated packs. It backs up known RC2, RC3 and RC4 files beside the replacements as .bak files. User edits stop installation. Unchecking an option leaves installed files in place. Rerun setup to resume an interrupted download.
 
-For an offline installation, use the RC7 catalog.xml. Collect the required ZIPs using each part's source URL and name, falling back to the catalog source when omitted. Keep the original filenames together in one folder. Many unchanged packages come from earlier releases. Point Setup at this folder.
+For an offline installation, use the manager-001 catalog.xml. Collect the required ZIPs using each part's source URL and name, falling back to the catalog source when omitted. Keep the original filenames together in one folder. Many unchanged packages come from earlier releases. Point Setup at this folder.
 
-For PowerShell, download the RC7 CLI and run
+For PowerShell, download the Content Manager CLI and run
 
-    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/rc7-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Raceta solar-terrain
+    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/manager-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Raceta solar-terrain
 
 Use `full` for all options or add `tools` to install the editors and FlightLab.
 
