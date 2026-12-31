@@ -1,6 +1,22 @@
-# Sim2027 RC6 for Windows x64
+# Sim2027 RC7 for Windows x64
 
-**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/rc6-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/rc6-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.6) · [Visual tour](https://signific999.github.io/Sim2027/)
+**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/rc7-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/rc7-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.7) · [Visual tour](https://signific999.github.io/Sim2027/)
+
+## Raceta and Scout expedition
+
+Select **Fictional / Raceta + Scout rover and cargo pods** in Setup. This one selection installs the updated Raceta, its Scout carrier configuration, the six-wheel Scout rover and both interchangeable cargo pods. Close the simulator and select your existing installation to upgrade. Reselect all installed options together, including tools.
+
+| Start in `scripts/launch` | What to try |
+| --- | --- |
+| `Run-Scout-Earth.cmd` | Deploy the lift, roll Scout out and drive on Earth. |
+| `Run-Cargo-Exchange.cmd` | Swap the standard freight pod for the loaded Scout pod. |
+| `Run-Scout-Titan.cmd` | Add **Solar System / Surfaces** in the same install pass to explore the Titan dunes. |
+
+Open **CARGO** with Ctrl+Shift+9. For a loaded rover, choose **DEPLOY**, wait for the ramp, then choose **ROLL OUT**. A scenario restart resets the exchange. [Deployment and recovery guide](https://github.com/signific999/Sim2027/blob/v2027-rc.7/manuals/developer/Scout.md).
+
+RC7 also updates aircraft cockpits, lighting, both editors and hardware detection. Select F-14B, F-15D and F-16 together for FighterLights. The optional [Mercury surveys](https://github.com/signific999/Sim2027/blob/v2027-rc.7/manuals/developer/MercuryTerrain.md) add 182 MiB of downloads plus any missing Surfaces and Orbital Atlas files.
+
+## Other highlights
 
 **P-38 Lightning** adds a FlightGear twin-engine fighter with 18 liveries. Select **World War II / P-38 Lightning**. [Aircraft credits](https://github.com/signific999/Sim2027/blob/v2027-rc.6/licenses/P38/CREDITS.md) and [editable source](https://github.com/signific999/Sim2027-Content/releases/download/rc6-001/P38-Source.zip).
 
@@ -8,7 +24,7 @@
 
 **Carrier and radar flights** bring new F-14B instruments and recorded approaches. Select F-14B, Truman and Hawaii together for `Replay-Truman-Recovery.cmd` in `scripts/launch`. Select F-14B and F-15D for RadarFlight.
 
-**Upgrading** requires closing the simulator and editors. Choose your existing folder and reselect your installed options, including tools, in one Install / verify pass. RC6 updates the runtime, flight definitions, weather, glare, frame pacing, audio, FlightLab and both editors. Allow 36 GiB free for a full installation.
+Allow 36 GiB free for a full installation, with extra room for backups during upgrades.
 
 **Titan terrain** - Select Solar System / Surfaces. Existing RC5.3 Surfaces installations need about 132 MiB. Choose Armored Car + EV together with Surfaces for three rover scripts, or choose Kestrel in Free exploration.
 
@@ -54,11 +70,11 @@ The editors and FlightLab are optional. VehicleEditor and FlightLab use native .
 
 Setup checks existing files and downloads only missing or recognized outdated packs. It backs up known RC2, RC3 and RC4 files beside the replacements as .bak files. User edits stop installation. Unchecking an option leaves installed files in place. Rerun setup to resume an interrupted download.
 
-For an offline installation, use the RC6 catalog.xml. Collect the required ZIPs using each part's source URL and name, falling back to the catalog source when omitted. Keep the original filenames together in one folder. Many unchanged packages come from earlier releases. Point Setup at this folder.
+For an offline installation, use the RC7 catalog.xml. Collect the required ZIPs using each part's source URL and name, falling back to the catalog source when omitted. Keep the original filenames together in one folder. Many unchanged packages come from earlier releases. Point Setup at this folder.
 
-For PowerShell, download the RC6 CLI and run
+For PowerShell, download the RC7 CLI and run
 
-    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/rc6-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-P38 venus
+    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/rc7-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Raceta solar-terrain
 
 Use `full` for all options or add `tools` to install the editors and FlightLab.
 
