@@ -1,20 +1,30 @@
 # Sim2027 RC7 for Windows x64
 
-**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/manager-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/manager-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.7.1) · [Visual tour](https://signific999.github.io/Sim2027/)
+**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/scout-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/scout-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.7.2) · [Visual tour](https://signific999.github.io/Sim2027/)
 
-## Content Manager 1.0
+## Drive Kestrel Scout independently
 
-**Upgrading from RC7 or earlier?** Download the new setup once. Close the simulator and editors, choose the existing installation folder, confirm the selected packs and click **Install / verify**. This release keeps the RC7 simulator, world renderer, editors and assets. It adds a launcher check and installs `Sim2027-Content.exe` in that folder.
+Choose **Cars and Trucks / Kestrel Scout 6x6** in Content Manager 2. The rover adds about 397 KiB to Earth Starter. No carrier or other vehicle is required. This is a separate choice from the larger Kestrel Expedition Rover.
+
+- **Utah** — Open `scripts/launch/Run-Scout-Solo.cmd` or select Scout in Free exploration.
+- **Titan** — Also select **Solar System / Surfaces** to add `scripts/launch/Run-Scout-Solo-Titan.cmd`.
+- **Carrier operations** — Choose **Fictional / Raceta + Scout rover and cargo pods**. The manager includes Scout automatically and keeps the expedition and pod exchange shortcuts.
+
+Already using Content Manager 1? Open `Sim2027-Content.exe` and check for updates. Allow the manager upgrade, then select Scout and click **Install / verify** for the new shortcuts. [Scout guide](https://signific999.github.io/Sim2027/scout.html).
+
+## Content Manager 2
+
+**Using an older installer without Content Manager?** Download the new setup once. Close the simulator and editors, choose the existing installation folder, confirm the selected packs and click **Install / verify**. This release keeps the RC7 simulator, world renderer, editors and assets. It adds a launcher check and installs `Sim2027-Content.exe` in that folder.
 
 Open **Sim2027-Content.exe** to find new content, verify files or change update preferences. **Run-Sim2027.cmd** starts the simulator and checks in the background once a day by default. Launching the simulator executable directly skips the check. The manager can update itself automatically. Simulator and content downloads require your approval.
 
 **Windows signature notice.** The two installers are signed with the project's self-signed certificate. Windows may report an untrusted publisher. Verify the downloaded setup against the SHA-256 below. You do not need to install the certificate or change Windows trust settings.
 
 ```text
-f20752765a52c8a2913fd82478572b3062f2214b62fa0a0c65ed6de83141c482  Sim2027-Setup.exe
+00f4d6022111a97cb1241e6578a52ea84f9f6eb0e97e42fa0f2133211268ae2f  Sim2027-Setup.exe
 ```
 
-[Manager guide and offline instructions](https://github.com/signific999/Sim2027/blob/v2027-rc.7.1/installer/ContentManager.md) · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/manager-001)
+[Manager guide and offline instructions](https://github.com/signific999/Sim2027/blob/v2027-rc.7.2/installer/ContentManager.md) · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/scout-001)
 
 ## Raceta and Scout expedition
 
@@ -84,11 +94,11 @@ The editors and FlightLab are optional. VehicleEditor and FlightLab use native .
 
 Setup checks existing files and downloads only missing or recognized outdated packs. It backs up known RC2, RC3 and RC4 files beside the replacements as .bak files. User edits stop installation. Unchecking an option leaves installed files in place. Rerun setup to resume an interrupted download.
 
-For an offline installation, use the manager-001 catalog.xml. Collect the required ZIPs using each part's source URL and name, falling back to the catalog source when omitted. Keep the original filenames together in one folder. Many unchanged packages come from earlier releases. Point Setup at this folder.
+For an offline installation, use the scout-001 catalog.xml. Collect the required ZIPs using each part's source URL and name, falling back to the catalog source when omitted. Keep the original filenames together in one folder. Many unchanged packages come from earlier releases. Point Setup at this folder.
 
 For PowerShell, download the Content Manager CLI and run
 
-    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/manager-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Raceta solar-terrain
+    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/scout-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Raceta solar-terrain
 
 Use `full` for all options or add `tools` to install the editors and FlightLab.
 
