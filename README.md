@@ -1,6 +1,14 @@
-# Sim2027 RC7 for Windows x64
+# Sim2027 RC8 for Windows x64
 
-**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/scout-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/scout-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.7.2) · [Visual tour](https://signific999.github.io/Sim2027/)
+**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/rc8-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/rc8-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.8) · [Visual tour](https://signific999.github.io/Sim2027/)
+
+## RC8 highlights
+
+Choose **Zurich and the Swiss Alps** in Content Manager (3.28 GiB download, 5.06 GiB installed). Restart and select Shared. Try `Run-Sim2027.cmd --earth-renderer shared --entry zurichfield` for an airport panorama. [Swiss starts, coverage and credits](https://github.com/signific999/Sim2027/blob/v2027-rc.8/manuals/user/Switzerland.md) | [Gallery](https://signific999.github.io/Sim2027/gallery.html#switzerland)
+
+The F-14B, F-15D, F-16, P-38 and P-51 each include a practice range scenario. Hawaii adds revised streets and lighting. New vegetation adds ground cover and broadleaf trees. RC8 also updates lunar relief, the simulator, FlightLab and both editors.
+
+Already installed? Close the simulator, open Sim2027-Content.exe, check for updates and select Install / verify. The manager retrieves unchanged packages from earlier releases.
 
 ## Drive Kestrel Scout independently
 
@@ -21,10 +29,10 @@ Open **Sim2027-Content.exe** to find new content, verify files or change update 
 **Windows signature notice.** The two installers are signed with the project's self-signed certificate. Windows may report an untrusted publisher. Verify the downloaded setup against the SHA-256 below. You do not need to install the certificate or change Windows trust settings.
 
 ```text
-00f4d6022111a97cb1241e6578a52ea84f9f6eb0e97e42fa0f2133211268ae2f  Sim2027-Setup.exe
+59f88f052ea7a53bb34bc4741b8862fdb53aa8e9506af282931802f85cdb0d51  Sim2027-Setup.exe
 ```
 
-[Manager guide and offline instructions](https://github.com/signific999/Sim2027/blob/v2027-rc.7.2/installer/ContentManager.md) · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/scout-001)
+[Manager guide and offline instructions](https://github.com/signific999/Sim2027/blob/v2027-rc.8/installer/ContentManager.md) · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/rc8-001)
 
 ## Raceta and Scout expedition
 
@@ -48,7 +56,7 @@ RC7 also updates aircraft cockpits, lighting, both editors and hardware detectio
 
 **Carrier and radar flights** bring new F-14B instruments and recorded approaches. Select F-14B, Truman and Hawaii together for `Replay-Truman-Recovery.cmd` in `scripts/launch`. Select F-14B and F-15D for RadarFlight.
 
-Allow 36 GiB free for a full installation, with extra room for backups during upgrades.
+Allow 42 GiB free for a full installation, with extra room for backups during upgrades.
 
 **Titan terrain** - Select Solar System / Surfaces. Existing RC5.3 Surfaces installations need about 132 MiB. Choose Armored Car + EV together with Surfaces for three rover scripts, or choose Kestrel in Free exploration.
 
@@ -64,7 +72,7 @@ Allow 36 GiB free for a full installation, with extra room for backups during up
 
 **VR switching** — Press **Ctrl+Tab** to switch between desktop and OpenXR during a session. The desktop mirror now runs independently of the headset. Close Sim2027 and select your existing installation to upgrade.
 
-1. Download the signed installer. Compare its SHA-256 with SHA256SUMS.txt in the release. Allow 36 GiB free for a full installation. Earth Starter downloads about 5.48 GiB.
+1. Download the signed installer. Compare its SHA-256 with SHA256SUMS.txt in the release. Allow 42 GiB free for a full installation. Earth Starter downloads about 5.48 GiB.
 2. Close running Sim2027 applications. Keep the HTTPS source and choose a fresh folder or your existing Sim2027 installation. If updating installed editors, select the tools pack too.
 3. Select **Scenery / Hawaii** for island detail. Select any combination of F-14B, F-15D and F-16 under **Modern Aircraft**, P-51 under **World War II**, or R44 under **Helicopters**. Choose **Marine / USS Harry S. Truman** to add the carrier. **Demo Vehicles** includes Trainer by default and offers Explorer, Fanjet, Helicopter, Jet, Pontoon and Roadster individually. Pontoon includes Deer Creek and Water scenarios.
 4. Select **Install / verify**, then open Run-Sim2027.cmd. Choose **TomcatPacific** for a catapult start when both the F-14B and Truman are selected. Choose **TrumanPacific** to command the carrier in the Pacific without Hawaii or an F-14B. Use Free exploration and the Demo Vehicles filter for the sample vehicles.
@@ -84,7 +92,7 @@ The Corvette is a preview only. Its model is not distributed.
 
 ## Flying in Hawaii
 
-Select **Scenery / Hawaii** for a 1.20 GiB download (2.31 GiB installed). Choose Earth and an island entry such as Honolulu, Kahului, Kona, Hilo or Lihue. See [Flying the Hawaiian Islands](https://github.com/signific999/Sim2027/blob/main/manuals/user/Hawaii.md) for the full list.
+Select **Scenery / Hawaii** for a 1.25 GiB download (2.35 GiB installed). Choose Earth and an island entry such as Honolulu, Kahului, Kona, Hilo or Lihue. See [Flying the Hawaiian Islands](https://github.com/signific999/Sim2027/blob/main/manuals/user/Hawaii.md) for the full list.
 
 For the four Tomcat carrier scenarios, check **Hawaii, USS Harry S. Truman and F-14B together**, including any of those packs already installed. Setup verifies existing files. Open **Truman** or **TrumanLaunch** off Oahu, or **MauiCarrier** or **MauiAirWing** north of Maui. MauiAirWing puts you on the second catapult with another Tomcat parked below deck.
 
@@ -94,11 +102,11 @@ The editors and FlightLab are optional. VehicleEditor and FlightLab use native .
 
 Setup checks existing files and downloads only missing or recognized outdated packs. It backs up known RC2, RC3 and RC4 files beside the replacements as .bak files. User edits stop installation. Unchecking an option leaves installed files in place. Rerun setup to resume an interrupted download.
 
-For an offline installation, use the scout-001 catalog.xml. Collect the required ZIPs using each part's source URL and name, falling back to the catalog source when omitted. Keep the original filenames together in one folder. Many unchanged packages come from earlier releases. Point Setup at this folder.
+For an offline installation, use the rc8-001 catalog.xml. Collect the required ZIPs using each part's source URL and name, falling back to the catalog source when omitted. Keep the original filenames together in one folder. Many unchanged packages come from earlier releases. Point Setup at this folder.
 
 For PowerShell, download the Content Manager CLI and run
 
-    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/scout-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Raceta solar-terrain
+    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/rc8-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Raceta solar-terrain
 
 Use `full` for all options or add `tools` to install the editors and FlightLab.
 
