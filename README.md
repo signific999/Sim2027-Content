@@ -1,10 +1,20 @@
-# Sim2027 RC8 for Windows x64
+# Sim2027 RC9 for Windows x64
 
-**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/rc8-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/rc8-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.8) · [Visual tour](https://signific999.github.io/Sim2027/)
+**[Download Sim2027-Setup.exe](https://github.com/signific999/Sim2027-Content/releases/download/rc9-001/Sim2027-Setup.exe)** · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/rc9-001) · [Source](https://github.com/signific999/Sim2027/tree/v2027-rc.9) · [Visual tour](https://signific999.github.io/Sim2027/)
+
+## RC9 highlights
+
+Select **Cars and Trucks / Vesper GT** in Content Manager. The new rear-wheel-drive coupe adds 38.4 MiB. Try the Alpine Loop in Utah with Earth Starter. [Vesper GT guide](https://signific999.github.io/Sim2027/vesper.html)
+
+- Natural temperature uses historical NOAA climate data. Try WasatchWeather and WasatchTemperature with the F-15D. WorldEditor supports airport surface overrides. Tire sounds respond to wet pavement, slush and snow.
+- The F-14B, F-15D and F-16 automatically include the shared aircraft stores package. The P-51 and P-38 add failure scenarios. Select the P-51 for ExpertPilot.
+- Updated Raceta, controller setup, Vehicle Editor store previews, WorldEditor, FlightLab and the simulator.
+
+Existing users can close the simulator, open Sim2027-Content.exe, check for updates and choose Install / verify. Previous releases supply unchanged packages.
 
 ## RC8 highlights
 
-Choose **Zurich and the Swiss Alps** in Content Manager (3.28 GiB download, 5.06 GiB installed). Restart and select Shared. Try `Run-Sim2027.cmd --earth-renderer shared --entry zurichfield` for an airport panorama. [Swiss starts, coverage and credits](https://github.com/signific999/Sim2027/blob/v2027-rc.8/manuals/user/Switzerland.md) | [Gallery](https://signific999.github.io/Sim2027/gallery.html#switzerland)
+Choose **Zurich and the Swiss Alps** in Content Manager (3.28 GiB download, 5.06 GiB installed). Restart and select Shared. Try `Run-Sim2027.cmd --earth-renderer shared --entry zurichfield` for an airport panorama. [Swiss starts, coverage and credits](https://github.com/signific999/Sim2027/blob/v2027-rc.9/manuals/user/Switzerland.md) | [Gallery](https://signific999.github.io/Sim2027/gallery.html#switzerland)
 
 The F-14B, F-15D, F-16, P-38 and P-51 each include a practice range scenario. Hawaii adds revised streets and lighting. New vegetation adds ground cover and broadleaf trees. RC8 also updates lunar relief, the simulator, FlightLab and both editors.
 
@@ -29,10 +39,10 @@ Open **Sim2027-Content.exe** to find new content, verify files or change update 
 **Windows signature notice.** The two installers are signed with the project's self-signed certificate. Windows may report an untrusted publisher. Verify the downloaded setup against the SHA-256 below. You do not need to install the certificate or change Windows trust settings.
 
 ```text
-59f88f052ea7a53bb34bc4741b8862fdb53aa8e9506af282931802f85cdb0d51  Sim2027-Setup.exe
+fd1e577fdbb0d5b7d38bbc9cf7431b3a55c3e547230d657b49e17bea13fbdfb0  Sim2027-Setup.exe
 ```
 
-[Manager guide and offline instructions](https://github.com/signific999/Sim2027/blob/v2027-rc.8/installer/ContentManager.md) · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/rc8-001)
+[Manager guide and offline instructions](https://github.com/signific999/Sim2027/blob/v2027-rc.9/installer/ContentManager.md) · [Release files and checksums](https://github.com/signific999/Sim2027-Content/releases/tag/rc9-001)
 
 ## Raceta and Scout expedition
 
@@ -102,11 +112,11 @@ The editors and FlightLab are optional. VehicleEditor and FlightLab use native .
 
 Setup checks existing files and downloads only missing or recognized outdated packs. It backs up known RC2, RC3 and RC4 files beside the replacements as .bak files. User edits stop installation. Unchecking an option leaves installed files in place. Rerun setup to resume an interrupted download.
 
-For an offline installation, use the rc8-001 catalog.xml. Collect the required ZIPs using each part's source URL and name, falling back to the catalog source when omitted. Keep the original filenames together in one folder. Many unchanged packages come from earlier releases. Point Setup at this folder.
+For an offline installation, use the rc9-001 catalog.xml. Collect the required ZIPs using each part's source URL and name, falling back to the catalog source when omitted. Keep the original filenames together in one folder. Many unchanged packages come from earlier releases. Point Setup at this folder.
 
 For PowerShell, download the Content Manager CLI and run
 
-    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/rc8-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Raceta solar-terrain
+    .\Sim2027-Setup-CLI.exe --install https://github.com/signific999/Sim2027-Content/releases/download/rc9-001 "$env:LOCALAPPDATA\Sim2027-Preview" vehicle-Raceta solar-terrain
 
 Use `full` for all options or add `tools` to install the editors and FlightLab.
 
